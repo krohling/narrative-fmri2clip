@@ -1,0 +1,14 @@
+numpy
+h5py
+scikit-learn
+tqdm
+torch
+torchvision
+torchaudio
+textgrid
+diffusers
+transformers
+accelerate
+matplotlib
+pillow
+wandb
